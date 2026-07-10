@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudarshan Desai | AI & Full-Stack Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Sudarshan Desai, an ambitious Computer Science Engineering student, AI developer, and full-stack developer passionate about building scalable applications and intelligence-driven solutions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for Floating Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+
+
+    <!-- Elegant Loading Animation -->
+    <div class="loader-container" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Sudarshan</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-text">dev</span>
+                <span class="logo-bracket">&gt;</span>
+            </div>
+            <div class="loader-bar-bg">
+                <div class="loader-bar-fill" id="loader-progress"></div>
+            </div>
+            <div class="loader-status">Initializing System...</div>
+        </div>
+    </div>
+
+    <!-- Floating Header / Navbar -->
+    <header class="main-header">
+        <nav class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Sudarshan</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-text">dev</span>
+                <span class="logo-bracket">&gt;</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#journey" class="nav-link">Journey</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="#contact" class="cta-button nav-cta">Let's Connect</a>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content scroll-reveal fade-left">
+                    <div class="hero-tag-wrapper">
+                        <span class="hero-tag"><span class="tag-pulse"></span>Available for Internships & Projects</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <br>
+                        <span class="animated-gradient-text">Sudarshan Desai</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Computer Science Engineering Student
+                    </h2>
+                    <div class="hero-roles">
+                        <span class="role-badge">AI Developer</span>
+                        <span class="role-separator">•</span>
+                        <span class="role-badge">Full Stack Developer</span>
+                        <span class="role-separator">•</span>
+                        <span class="role-badge">Cloud Enthusiast</span>
+                    </div>
+                    <p class="hero-desc">
+                        I am a Computer Science Engineering student passionate about Artificial Intelligence, Full Stack Development, Cloud Computing and building impactful software. I actively participate in hackathons, enjoy solving real-world problems through technology, and continuously explore modern software engineering practices including scalable system design, DevOps and AI-powered applications.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="cta-button primary-btn">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="cta-button secondary-btn">
+                            <span>Contact Me</span>
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual scroll-reveal fade-right">
+                    <div class="terminal-mockup">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">sudarshan@ai-agent: ~</span>
+                            <i data-lucide="terminal" class="terminal-icon"></i>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line"><span class="terminal-prompt">$</span> <span class="text-cmd">curl -s https://api.sudarshan.dev/status</span></div>
+                            <div class="terminal-line terminal-output">Fetching profile analysis...</div>
+                            <div class="terminal-line terminal-output"><span class="text-success">[OK]</span> Student @ RNS Institute of Technology</div>
+                            <div class="terminal-line"><span class="terminal-prompt">$</span> <span class="text-cmd">python analyze_codebase.py --repo "CodeMind_AI"</span></div>
+                            <div class="terminal-line terminal-output text-dim">&gt; Connecting to Repository Analysis Memory...</div>
+                            <div class="terminal-line terminal-output text-dim">&gt; Indexing repository components...</div>
+                            <div class="terminal-line terminal-output"><span class="text-info">[SYS]</span> 14 source files analyzed. Architecture mapped.</div>
+                            <div class="terminal-line terminal-output"><span class="text-warning">[WARN]</span> 0 security risks found. Code health: 100%</div>
+                            <div class="terminal-line"><span class="terminal-prompt">$</span> <span class="text-cmd">cat skills_summary.json</span></div>
+                            <div class="terminal-line terminal-output font-json">{
+  "core": ["Python", "JavaScript", "TypeScript"],
+  "ai": ["GenAI", "LLM Integration", "Agentic Workflows"],
+  "stack": ["React", "NodeJS", "Express", "Supabase"]
+}</div>
+                            <div class="terminal-line blinking-cursor-line"><span class="terminal-prompt">$</span> <span class="blinking-cursor">_</span></div>
+                        </div>
+                    </div>
+                    <!-- Decorative background glows -->
+                    <div class="glow-sphere glow-sphere-1"></div>
+                    <div class="glow-sphere glow-sphere-2"></div>
+                </div>
+            </div>
+
+            <!-- Stats Micro-Section -->
+            <div class="stats-section scroll-reveal fade-up">
+                <div class="container stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper"><i data-lucide="code-2"></i></div>
+                        <div class="stat-content">
+                            <span class="stat-number" data-target="30">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Skills & Technologies</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper"><i data-lucide="folder-git-2"></i></div>
+                        <div class="stat-content">
+                            <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper"><i data-lucide="trophy"></i></div>
+                        <div class="stat-content">
+                            <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Hackathons Joined</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ME -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header scroll-reveal fade-up">
+                    <span class="section-tag">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info scroll-reveal fade-left">
+                        <h3 class="about-subtitle">Transforming Ideas Into Scalable Software</h3>
+                        <p class="about-text">
+                            I am a driven Computer Science Engineering student who lives at the intersection of robust backend engineering and cutting-edge intelligence. I enjoy building products that don't just solve problems, but offer seamless, premium user experiences.
+                        </p>
+                        <p class="about-text">
+                            My journey is fueled by a curiosity for emerging tech, active collaboration in hackathons, and a relentless focus on creating high-quality, practical software solutions.
+                        </p>
+                        <div class="about-quote">
+                            <i data-lucide="quote" class="quote-icon"></i>
+                            <p>"The best way to predict the future is to build it. I focus on developing clean, intelligent, and scalable code structures that make a difference."</p>
+                        </div>
+                    </div>
+
+                    <div class="about-mindsets scroll-reveal fade-right">
+                        <div class="mindset-card">
+                            <div class="mindset-icon-bg"><i data-lucide="brain-circuit"></i></div>
+                            <div class="mindset-info">
+                                <h4>Building AI Products</h4>
+                                <p>Integrating LLMs, prompt engineering, agentic workflows, and analysis systems into production pipelines.</p>
+                            </div>
+                        </div>
+
+                        <div class="mindset-card">
+                            <div class="mindset-icon-bg"><i data-lucide="layers"></i></div>
+                            <div class="mindset-info">
+                                <h4>Full Stack Mastery</h4>
+                                <p>Designing seamless client interfaces while implementing secure, transactional databases and API gateways.</p>
+                            </div>
+                        </div>
+
+                        <div class="mindset-card">
+                            <div class="mindset-icon-bg"><i data-lucide="users-2"></i></div>
+                            <div class="mindset-info">
+                                <h4>Hackathons & Collaboration</h4>
+                                <p>Thriving under tight deadlines, brainstorming architectures, and delivering polished MVP demos with teams.</p>
+                            </div>
+                        </div>
+
+                        <div class="mindset-card">
+                            <div class="mindset-icon-bg"><i data-lucide="infinity"></i></div>
+                            <div class="mindset-info">
+                                <h4>DevOps & Scalability</h4>
+                                <p>Deploying containerized services, managing CI/CD runs, and utilizing cloud infrastructure for optimization.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header scroll-reveal fade-up">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">My Tech Stack</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="1">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="terminal"></i></div>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">Python</span>
+                            <span class="skill-badge">Java</span>
+                            <span class="skill-badge">C</span>
+                            <span class="skill-badge">JavaScript</span>
+                            <span class="skill-badge">TypeScript</span>
+                            <span class="skill-badge">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="2">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="layout"></i></div>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">React</span>
+                            <span class="skill-badge">HTML5</span>
+                            <span class="skill-badge">CSS3</span>
+                            <span class="skill-badge">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="3">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="server"></i></div>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">Node.js</span>
+                            <span class="skill-badge">Express.js</span>
+                            <span class="skill-badge">REST APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- Database -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="4">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="hard-drive"></i></div>
+                            <h3>Database</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">PostgreSQL</span>
+                            <span class="skill-badge">MySQL</span>
+                            <span class="skill-badge">Supabase</span>
+                        </div>
+                    </div>
+
+                    <!-- Artificial Intelligence -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="5">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="cpu"></i></div>
+                            <h3>Artificial Intelligence</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">Generative AI</span>
+                            <span class="skill-badge">LLM Applications</span>
+                            <span class="skill-badge">Prompt Engineering</span>
+                            <span class="skill-badge">AI Workflow Design</span>
+                            <span class="skill-badge">AI Integrations</span>
+                            <span class="skill-badge">Repository Analysis</span>
+                        </div>
+                    </div>
+
+                    <!-- Cloud & DevOps -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="6">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="cloud"></i></div>
+                            <h3>Cloud & DevOps</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">Docker</span>
+                            <span class="skill-badge">Kubernetes</span>
+                            <span class="skill-badge">Git</span>
+                            <span class="skill-badge">GitHub</span>
+                            <span class="skill-badge">Vercel</span>
+                            <span class="skill-badge">Netlify</span>
+                            <span class="skill-badge">CI/CD Fundamentals</span>
+                            <span class="skill-badge">Cloud Computing</span>
+                        </div>
+                    </div>
+
+                    <!-- Other -->
+                    <div class="skills-category-card scroll-reveal fade-up" data-delay="7">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper"><i data-lucide="compass"></i></div>
+                            <h3>Other Skills</h3>
+                        </div>
+                        <div class="skill-badges-container">
+                            <span class="skill-badge">Data Structures & Algos</span>
+                            <span class="skill-badge">Problem Solving</span>
+                            <span class="skill-badge">Software Architecture</span>
+                            <span class="skill-badge">Team Collaboration</span>
+                            <span class="skill-badge">Agile Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PROJECTS -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header scroll-reveal fade-up">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: CodeMind AI -->
+                    <div class="project-card scroll-reveal fade-up" data-delay="1">
+                        <div class="project-image-mockup mockup-ai">
+                            <div class="project-mockup-screen">
+                                <div class="project-mockup-header">
+                                    <div class="window-dot"></div>
+                                    <div class="window-dot"></div>
+                                    <div class="window-dot"></div>
+                                    <div class="window-url">code-mind-ai-gold.vercel.app</div>
+                                </div>
+                                <div class="project-mockup-content mockup-screenshot-content">
+                                    <img src="codemind_homepage.png" alt="CodeMind AI Homepage Screenshot" class="project-homepage-screenshot">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">CodeMind AI</h3>
+                            <p class="project-desc">
+                                AI-powered software engineering assistant that deeply analyses an entire GitHub repository, understands project architecture with persistent memory, detects risks and security concerns, explains code structure, and helps developers navigate large codebases intelligently.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">AI</span>
+                                <span class="tag">LLMs</span>
+                                <span class="tag">Repository Analysis</span>
+                                <span class="tag">Memory Systems</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">React</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sudarshan-118/CodeMind-AI" target="_blank" class="project-link-btn">
+                                    <span>Code</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="https://code-mind-ai-gold.vercel.app/" target="_blank" class="project-link-btn">
+                                    <span>Live Demo</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Sahay Sathi -->
+                    <div class="project-card scroll-reveal fade-up" data-delay="2">
+                        <div class="project-image-mockup mockup-sahay">
+                            <div class="project-mockup-screen">
+                                <div class="project-mockup-header">
+                                    <div class="window-dot"></div>
+                                    <div class="window-dot"></div>
+                                    <div class="window-dot"></div>
+                                    <div class="window-url">emergency108.netlify.app</div>
+                                </div>
+                                <div class="project-mockup-content mockup-screenshot-content">
+                                    <img src="sahaysathi_homepage.png" alt="Sahay Sathi Homepage Screenshot" class="project-homepage-screenshot">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">Sahay Sathi</h3>
+                            <p class="project-desc">
+                                A smart digital assistance platform built to simplify access to essential services with an intuitive interface, secure backend, and AI-powered user experience.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Supabase</span>
+                                <span class="tag">AI</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sudarshan-118/SahaySathi" target="_blank" class="project-link-btn">
+                                    <span>Code</span>
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="https://emergency108.netlify.app/" target="_blank" class="project-link-btn">
+                                    <span>Live Demo</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: GitHub See More Projects CTA -->
+                    <div class="project-card scroll-reveal fade-up cta-card" data-delay="3">
+                        <div class="project-image-mockup mockup-github-cta">
+                            <div class="project-mockup-screen">
+                                <div class="project-mockup-header">
+                                    <div class="window-dot"></div>
+                                    <div class="window-dot"></div>
+                                    <div class="window-dot"></div>
+                                    <div class="window-url">github.com/sudarshan-118</div>
+                                </div>
+                                <div class="project-mockup-content mockup-screenshot-content">
+                                    <img src="github_profile.png" alt="Sudarshan Desai GitHub Profile Screenshot" class="project-homepage-screenshot">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">Looking to see more?</h3>
+                            <p class="project-desc">
+                                Explore my complete repository catalogue on GitHub. I regularly publish source files, full-stack tools, academic projects, research notebooks, and custom AI utility workflows.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Open Source</span>
+                                <span class="tag">Academic Projects</span>
+                                <span class="tag">AI Notebooks</span>
+                                <span class="tag">Repository Hub</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sudarshan-118" target="_blank" class="cta-button primary-btn github-cta-btn">
+                                    <span>Explore My GitHub</span>
+                                    <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING TIMELINE -->
+        <section id="journey" class="journey-section">
+            <div class="container">
+                <div class="section-header scroll-reveal fade-up">
+                    <span class="section-tag">Timeline</span>
+                    <h2 class="section-title">My Learning Journey</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Node 1 -->
+                    <div class="timeline-item scroll-reveal fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022</span>
+                            <h3>Foundations of Engineering</h3>
+                            <p>Began Computer Science Engineering at RNS Institute of Technology. Focused intensely on learning core programming fundamentals including Python, Java, C, and Data Structures & Algorithms.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Node 2 -->
+                    <div class="timeline-item scroll-reveal fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023</span>
+                            <h3>Venturing into Full Stack Development</h3>
+                            <p>Mastered modern frontend frameworks and backend runtimes. Built scalable server architectures with Node.js and Express, integrated relational databases (PostgreSQL/MySQL), and started building full-stack applications.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Node 3 -->
+                    <div class="timeline-item scroll-reveal fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3>Embracing AI & Hackathons</h3>
+                            <p>Began active participation in hackathons. Learned to integrate Large Language Models (LLMs) into applications, developed custom prompt workflows, explored serverless systems like Supabase, and experimented with IoT architectures.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Node 4 -->
+                    <div class="timeline-item scroll-reveal fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 - Present</span>
+                            <h3>Agentic Architectures & Scalable Apps</h3>
+                            <p>Designing sophisticated AI repository analyzers and workflow setups. Exploring Docker, Kubernetes, CI/CD pipelines, and writing optimized code for intelligence-driven applications. Actively looking for challenging internships.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & EDUCATION -->
+        <section id="experience" class="exp-edu-section">
+            <div class="container">
+                <div class="exp-edu-grid">
+                    <!-- Experience -->
+                    <div class="exp-container">
+                        <div class="section-header scroll-reveal fade-up">
+                            <span class="section-tag">Career</span>
+                            <h2 class="section-title">Highlights & Experience</h2>
+                            <div class="section-underline"></div>
+                        </div>
+
+                        <div class="exp-timeline">
+                            <div class="exp-card scroll-reveal fade-left">
+                                <div class="exp-bullet"></div>
+                                <div class="exp-card-header">
+                                    <div class="exp-icon-wrapper"><i data-lucide="trophy"></i></div>
+                                    <div>
+                                        <h4>Active Hackathon Participant</h4>
+                                        <span class="exp-company">Tech Competitions</span>
+                                    </div>
+                                </div>
+                                <p class="exp-desc">Collaborating in high-pressure environments to architect, code, and deploy functional software MVPs within 24-48 hour sprints. Pitched ideas to panels of industry experts.</p>
+                            </div>
+
+                            <div class="exp-card scroll-reveal fade-left" data-delay="1">
+                                <div class="exp-bullet"></div>
+                                <div class="exp-card-header">
+                                    <div class="exp-icon-wrapper"><i data-lucide="brain"></i></div>
+                                    <div>
+                                        <h4>AI Application Developer</h4>
+                                        <span class="exp-company">Independent Work / Open Source</span>
+                                    </div>
+                                </div>
+                                <p class="exp-desc">Creating AI tools like CodeMind AI, designing memory contexts, embedding storage solutions, and orchestrating prompting structures for code parsing and risk assessment.</p>
+                            </div>
+
+                            <div class="exp-card scroll-reveal fade-left" data-delay="2">
+                                <div class="exp-bullet"></div>
+                                <div class="exp-card-header">
+                                    <div class="exp-icon-wrapper"><i data-lucide="code-2"></i></div>
+                                    <div>
+                                        <h4>Full Stack Developer</h4>
+                                        <span class="exp-company">Self-initiated Projects</span>
+                                    </div>
+                                </div>
+                                <p class="exp-desc">Writing secure REST APIs, designing DB schemas (PostgreSQL/MySQL), implementing Supabase auth structures, and creating high-performance UI layers using React.</p>
+                            </div>
+
+                            <div class="exp-card scroll-reveal fade-left" data-delay="3">
+                                <div class="exp-bullet"></div>
+                                <div class="exp-card-header">
+                                    <div class="exp-icon-wrapper"><i data-lucide="users"></i></div>
+                                    <div>
+                                        <h4>Open Source & Community</h4>
+                                        <span class="exp-company">Technical Leadership</span>
+                                    </div>
+                                </div>
+                                <p class="exp-desc">Contributing to developer resources on GitHub, engaging in peer hackathons, participating in college developer clubs, and hosting cooperative coding workshops.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="edu-container">
+                        <div class="section-header scroll-reveal fade-up">
+                            <span class="section-tag">Academics</span>
+                            <h2 class="section-title">Education</h2>
+                            <div class="section-underline"></div>
+                        </div>
+
+                        <div class="edu-timeline">
+                            <div class="edu-card scroll-reveal fade-right">
+                                <div class="edu-bullet"></div>
+                                <div class="edu-logo-wrapper">
+                                    <img src="rnsit_logo.png" alt="RNS Institute of Technology Logo" class="edu-college-logo">
+                                </div>
+                                <div class="edu-card-header">
+                                    <h3>Bachelor of Engineering</h3>
+                                    <span class="edu-badge-grad">Active</span>
+                                </div>
+                                <p class="edu-major">Computer Science Engineering</p>
+                                <div class="edu-meta">
+                                    <div class="edu-meta-item">
+                                        <i data-lucide="building"></i>
+                                        <span>RNS Institute of Technology</span>
+                                    </div>
+                                    <div class="edu-meta-item">
+                                        <i data-lucide="map-pin"></i>
+                                        <span>Bengaluru, Karnataka</span>
+                                    </div>
+                                    <div class="edu-meta-item">
+                                        <i data-lucide="calendar"></i>
+                                        <span>Graduation Year: 2028</span>
+                                    </div>
+                                </div>
+                                <p class="edu-desc">Deepening knowledge in advanced Data Structures, Design and Analysis of Algorithms, Software Engineering, Database Systems, Computer Networks, and Artificial Intelligence.</p>
+                                <div class="edu-highlights-container">
+                                    <span class="edu-highlight-title">Key Coursework & Focus:</span>
+                                    <ul class="edu-highlights-list">
+                                        <li>Maintained strong academic focus across core Computer Science disciplines.</li>
+                                        <li>Hands-on application development building with Generative AI and agent workflows.</li>
+                                        <li>Studying Database Systems (SQL/NoSQL), computer networks, and scalable system design.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Development Workflow Animated Pipeline Card -->
+                            <div class="edu-card workflow-card scroll-reveal fade-right" data-delay="1">
+                                <div class="edu-bullet"></div>
+                                <div class="workflow-header">
+                                    <div class="workflow-icon-bg"><i data-lucide="git-branch"></i></div>
+                                    <div>
+                                        <h4>Development Pipeline</h4>
+                                        <span class="workflow-subtitle">How I Build Scalable Products</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="workflow-steps-container">
+                                    <!-- Step 1 -->
+                                    <div class="workflow-step">
+                                        <div class="step-num-node">
+                                            <span class="step-number">01</span>
+                                            <div class="step-line-connection"></div>
+                                        </div>
+                                        <div class="step-details">
+                                            <h5>System Architecture</h5>
+                                            <p>Conceptualizing relational schemas, modular API routers, and AI integration checkpoints.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Step 2 -->
+                                    <div class="workflow-step">
+                                        <div class="step-num-node pulse-glow">
+                                            <span class="step-number">02</span>
+                                            <div class="step-line-connection"></div>
+                                        </div>
+                                        <div class="step-details">
+                                            <h5>Agentic Engineering</h5>
+                                            <p>Orchestrating prompt workflows, vector index embeddings, and memory context systems.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Step 3 -->
+                                    <div class="workflow-step">
+                                        <div class="step-num-node pulse-glow-purple">
+                                            <span class="step-number">03</span>
+                                            <div class="step-line-connection"></div>
+                                        </div>
+                                        <div class="step-details">
+                                            <h5>Full-Stack Integration</h5>
+                                            <p>Writing secure backends, Supabase middleware, and responsive React interfaces.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Step 4 -->
+                                    <div class="workflow-step">
+                                        <div class="step-num-node success-node">
+                                            <i data-lucide="check"></i>
+                                        </div>
+                                        <div class="step-details">
+                                            <h5>Cloud Deployment</h5>
+                                            <p>Containerizing services via Docker and deploying on Vercel/Netlify with CI/CD tracks.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header scroll-reveal fade-up">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-details scroll-reveal fade-left">
+                        <h3>Let's Collaborate on Something Amazing</h3>
+                        <p class="contact-intro">
+                            If you're looking for an ambitious software engineer intern who can code robust backend scripts and orchestrate smart AI models, I'd love to chat. Reach out via email or connect with me on socials.
+                        </p>
+
+                        <div class="contact-cards-container">
+                            <!-- Email -->
+                            <div class="contact-info-card" onclick="navigator.clipboard.writeText('sudarshandesai54@gmail.com'); alert('Email address copied!');">
+                                <div class="contact-card-icon"><i data-lucide="mail"></i></div>
+                                <div class="contact-card-text">
+                                    <span class="info-label">Email Me</span>
+                                    <span class="info-val">sudarshandesai54@gmail.com</span>
+                                </div>
+                                <button class="copy-btn" aria-label="Copy Email"><i data-lucide="copy"></i></button>
+                            </div>
+
+                            <!-- Phone -->
+                            <a href="tel:+918088670740" class="contact-info-card">
+                                <div class="contact-card-icon"><i data-lucide="phone"></i></div>
+                                <div class="contact-card-text">
+                                    <span class="info-label">Call / WhatsApp</span>
+                                    <span class="info-val">+91 8088670740</span>
+                                </div>
+                                <div class="contact-card-arrow"><i data-lucide="arrow-up-right"></i></div>
+                            </a>
+
+                            <!-- Location -->
+                            <div class="contact-info-card">
+                                <div class="contact-card-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="contact-card-text">
+                                    <span class="info-label">Location</span>
+                                    <span class="info-val">Bengaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-wrapper">
+                            <a href="https://linkedin.com/in/sudarshan-desai-495130280" target="_blank" class="social-btn linkedin-btn">
+                                <i data-lucide="linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/sudarshan-118" target="_blank" class="social-btn github-btn">
+                                <i data-lucide="github"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper scroll-reveal fade-right">
+                        <!-- Formspree Integration: Put your Formspree ID inside the action URL -->
+                        <form id="contact-form" class="glass-form" action="https://formspree.io/f/xrewnkea" method="POST">
+                            <div class="form-title-group">
+                                <h3>Send a Message</h3>
+                                <p>Recruiter alerts are sent directly to Sudarshan's email inbox.</p>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <input type="text" name="name" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email Address</label>
+                                    <input type="email" name="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" name="subject" id="form-subject" placeholder="Project Discussion / Internship Offer" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea name="message" id="form-message" rows="5" placeholder="Hey Sudarshan, I came across your portfolio..." required></textarea>
+                            </div>
+                            <button type="submit" class="cta-button primary-btn full-width" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            <div class="form-feedback" id="form-feedback-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">&lt;Sudarshan.dev&gt;</span>
+                <p class="footer-subtitle">Ambitious Software Engineer crafting smart digital experiences.</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                </div>
+                <div class="footer-credits">
+                    <p>Designed & Developed with <i data-lucide="heart" class="heart-icon"></i> by Sudarshan Desai</p>
+                    <p class="copyright">&copy; 2026 Sudarshan Desai. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button with SVG Circular Progress -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <svg class="progress-ring" width="40" height="40">
+            <circle class="progress-ring-circle" stroke="url(#electric-gradient)" stroke-width="3" fill="transparent" r="16" cx="20" cy="20"/>
+            <defs>
+                <linearGradient id="electric-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00f2fe" />
+                    <stop offset="100%" stop-color="#7f00ff" />
+                </linearGradient>
+            </defs>
+        </svg>
+        <div class="back-to-top-arrow">
+            <i data-lucide="chevron-up"></i>
+        </div>
+    </button>
+
+    <script src="script.js?v=1.1"></script>
+</body>
+</html>
