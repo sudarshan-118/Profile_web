@@ -1589,10 +1589,16 @@ section {
     border-top: 3px solid var(--accent-blue);
 }
 
-.edu-badge-grad {
+.edu-badges-header {
     position: absolute;
     top: 20px;
     right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.edu-badge-grad {
     background: rgba(0, 242, 254, 0.08);
     border: 1px solid rgba(0, 242, 254, 0.15);
     color: var(--accent-blue);
@@ -1600,6 +1606,29 @@ section {
     font-weight: 700;
     padding: 3px 10px;
     border-radius: 12px;
+}
+
+.edu-badge-cgpa {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: rgba(251, 191, 36, 0.12);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    color: #fbbf24;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.15);
+}
+
+.edu-badge-cgpa i {
+    width: 12px;
+    height: 12px;
+}
+
+.edu-cgpa-item strong {
+    color: #fbbf24;
 }
 
 .edu-card h3 {
