@@ -115,6 +115,7 @@ A smart irrigation solution that leverages IoT concepts and automation to improv
 
 ### Artificial Intelligence
 
+- Machine Learning
 - Generative AI
 - Prompt Engineering
 - AI Workflow Design

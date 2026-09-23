@@ -1443,6 +1443,14 @@ section {
     transform: translateY(-2px);
 }
 
+.internship-badges-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
 .internship-badge-tag {
     display: inline-flex;
     align-items: center;
@@ -1456,10 +1464,25 @@ section {
     border: 1px solid rgba(0, 242, 254, 0.25);
     padding: 3px 10px;
     border-radius: 20px;
-    margin-bottom: 12px;
 }
 
-.internship-badge-tag i {
+.lor-badge-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.12);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    padding: 3px 10px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.15);
+}
+
+.internship-badge-tag i, .lor-badge-tag i {
     width: 12px;
     height: 12px;
 }
