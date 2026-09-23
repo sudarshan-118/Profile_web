@@ -499,23 +499,78 @@ section {
 
 .hero-roles {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 12px;
     margin-bottom: 24px;
 }
 
 .role-badge {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--accent-blue);
-    background: rgba(0, 242, 254, 0.05);
-    padding: 4px 12px;
-    border-radius: 6px;
-    border: 1px solid rgba(0, 242, 254, 0.1);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-heading);
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 30px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+    cursor: pointer;
+    letter-spacing: 0.3px;
+}
+
+.role-badge i {
+    width: 15px;
+    height: 15px;
+}
+
+.role-badge:hover {
+    transform: translateY(-3px);
+}
+
+.role-badge-ml {
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    box-shadow: 0 4px 15px rgba(251, 191, 36, 0.15);
+}
+
+.role-badge-ml:hover {
+    border-color: rgba(251, 191, 36, 0.7);
+    background: rgba(251, 191, 36, 0.18);
+    box-shadow: 0 6px 22px rgba(251, 191, 36, 0.35);
+}
+
+.role-badge-ai {
+    color: #00f2fe;
+    background: rgba(0, 242, 254, 0.1);
+    border: 1px solid rgba(0, 242, 254, 0.25);
+    box-shadow: 0 4px 15px rgba(0, 242, 254, 0.15);
+}
+
+.role-badge-ai:hover {
+    border-color: rgba(0, 242, 254, 0.7);
+    background: rgba(0, 242, 254, 0.18);
+    box-shadow: 0 6px 22px rgba(0, 242, 254, 0.35);
+}
+
+.role-badge-cloud {
+    color: #c084fc;
+    background: rgba(192, 132, 252, 0.1);
+    border: 1px solid rgba(192, 132, 252, 0.25);
+    box-shadow: 0 4px 15px rgba(192, 132, 252, 0.15);
+}
+
+.role-badge-cloud:hover {
+    border-color: rgba(192, 132, 252, 0.7);
+    background: rgba(192, 132, 252, 0.18);
+    box-shadow: 0 6px 22px rgba(192, 132, 252, 0.35);
 }
 
 .role-separator {
-    color: var(--text-muted);
+    display: none;
 }
 
 .hero-desc {
@@ -1799,9 +1854,10 @@ section {
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
-.social-btn i {
+.social-btn svg, .social-btn i {
     width: 18px;
     height: 18px;
+    flex-shrink: 0;
 }
 
 .linkedin-btn {
@@ -1824,6 +1880,61 @@ section {
 
 .github-btn:hover {
     border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Header & Footer Social Icons */
+.nav-social-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 6px;
+}
+
+.nav-social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-glass);
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.nav-social-btn:hover {
+    background: rgba(0, 242, 254, 0.12);
+    border-color: rgba(0, 242, 254, 0.35);
+    color: #00f2fe;
+    transform: translateY(-2px);
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-glass);
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.footer-social-link:hover {
+    background: rgba(0, 242, 254, 0.12);
+    border-color: rgba(0, 242, 254, 0.35);
+    color: #ffffff;
     transform: translateY(-2px);
 }
 
